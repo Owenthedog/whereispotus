@@ -1,0 +1,17 @@
+{
+  "name": "WHEREOTUS — Chain of Command",
+  "short_name": "WHEREOTUS",
+  "description": "Real-time presidential location tracker from public schedule feeds",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0c0c",
+  "theme_color": "#0c0c0c",
+  "orientation": "portrait-primary",
+  "categories": ["news", "utilities"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "screenshots": [],
+  "share_target": null
+}
